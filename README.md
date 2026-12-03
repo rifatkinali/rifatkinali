@@ -6,15 +6,18 @@ Part of that work is fuzzing the open-source software that reads this data and f
 
 ## Fixes merged upstream
 
-- **[NMEA2000](https://github.com/ttlappalainen/NMEA2000)**, C++ library for NMEA 2000 devices: three memory-safety bugs in Actisense, SeaSmart and device-list input, released in 4.25.1 ([#490](https://github.com/ttlappalainen/NMEA2000/pull/490))
-- **[OpenCPN](https://github.com/OpenCPN/OpenCPN)**, chart plotter: bounded multipart AIS accumulation ([#5479](https://github.com/OpenCPN/OpenCPN/pull/5479))
-- **[Signal K](https://github.com/SignalK/nmea0183-signalk)**, vessel data server: DSE, GSV and GNS sentence handling ([#399](https://github.com/SignalK/nmea0183-signalk/pull/399), [#400](https://github.com/SignalK/nmea0183-signalk/pull/400), [#401](https://github.com/SignalK/nmea0183-signalk/pull/401))
-- **[canboat](https://github.com/canboat/canboat)** and **[canboatjs](https://github.com/canboat/canboatjs)**, NMEA 2000 decoders: input bounds ([#1024](https://github.com/canboat/canboat/pull/1024), [#1025](https://github.com/canboat/canboat/pull/1025), [#522](https://github.com/canboat/canboatjs/pull/522))
-- **[pyais](https://github.com/M0r13n/pyais)**, AIS decoder: encoding fix, credited in 3.3.1 ([#231](https://github.com/M0r13n/pyais/pull/231))
+| Project | What was fixed | Pull request | Released in |
+|---|---|---|---|
+| **[NMEA2000](https://github.com/ttlappalainen/NMEA2000)**, C++ library for NMEA 2000 devices | Three memory-safety bugs in Actisense, SeaSmart and device-list input | [#490](https://github.com/ttlappalainen/NMEA2000/pull/490) | 4.25.1 |
+| **[Signal K](https://github.com/SignalK/nmea0183-signalk)**, vessel data server (NMEA 0183 parser) | DSE, GSV, GNS and DSC sentence handling | [#399](https://github.com/SignalK/nmea0183-signalk/pull/399), [#400](https://github.com/SignalK/nmea0183-signalk/pull/400), [#401](https://github.com/SignalK/nmea0183-signalk/pull/401), [#407](https://github.com/SignalK/nmea0183-signalk/pull/407) | 3.22.3 |
+| **[canboat](https://github.com/canboat/canboat)**, NMEA 2000 decoder | Input bounds in the PGN analyzer | [#1024](https://github.com/canboat/canboat/pull/1024), [#1025](https://github.com/canboat/canboat/pull/1025) | 9.0.0 |
+| **[canboatjs](https://github.com/canboat/canboatjs)**, NMEA 2000 library for Node.js | Malformed N2K text lines and BITLOOKUP reads | [#522](https://github.com/canboat/canboatjs/pull/522) | 4.0.0-beta.3 |
+| **[OpenCPN](https://github.com/OpenCPN/OpenCPN)**, chart plotter | Multipart AIS accumulation, DSE lookup and ship name copy | [#5479](https://github.com/OpenCPN/OpenCPN/pull/5479) | not yet released |
+| **[pyais](https://github.com/M0r13n/pyais)**, AIS decoder | Encoding of truncated type 6, 8 and 24 messages; the [#227](https://github.com/M0r13n/pyais/issues/227) report is credited in the changelog | [#231](https://github.com/M0r13n/pyais/pull/231) | 3.3.1 |
 
 ## In review
 
-[PX4 GPS drivers](https://github.com/PX4/PX4-GPSDrivers/pulls?q=is%3Apr+author%3Arifatkinali) (5), [ArduPilot](https://github.com/ArduPilot/ardupilot/pulls?q=is%3Apr+author%3Arifatkinali) (2), [OpenCPN](https://github.com/OpenCPN/OpenCPN/pulls?q=is%3Apr+author%3Arifatkinali+is%3Aopen) (3), Signal K ([NMEA 0183](https://github.com/SignalK/nmea0183-signalk/pulls?q=is%3Apr+author%3Arifatkinali+is%3Aopen) 1, [NMEA 2000](https://github.com/SignalK/n2k-signalk/pulls?q=is%3Apr+author%3Arifatkinali) 1), [GeoGate](https://github.com/fulup-bzh/GeoGate/pulls?q=is%3Apr+author%3Arifatkinali) (1)
+[PX4 GPS drivers](https://github.com/PX4/PX4-GPSDrivers/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (5), [ArduPilot](https://github.com/ArduPilot/ardupilot/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (2), [OpenCPN](https://github.com/OpenCPN/OpenCPN/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (3), [Signal K NMEA 2000](https://github.com/SignalK/n2k-signalk/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (1), [GeoGate](https://github.com/fulup-bzh/GeoGate/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (1)
 
 ## How
 
