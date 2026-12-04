@@ -13,11 +13,12 @@ Part of that work is fuzzing the open-source software that reads this data and f
 | **[canboat](https://github.com/canboat/canboat)**, NMEA 2000 decoder | Input bounds in the PGN analyzer | [#1024](https://github.com/canboat/canboat/pull/1024), [#1025](https://github.com/canboat/canboat/pull/1025) | 9.0.0 |
 | **[canboatjs](https://github.com/canboat/canboatjs)**, NMEA 2000 library for Node.js | Malformed N2K text lines and BITLOOKUP reads | [#522](https://github.com/canboat/canboatjs/pull/522) | 4.0.0-beta.3 |
 | **[OpenCPN](https://github.com/OpenCPN/OpenCPN)**, chart plotter | Multipart AIS accumulation, DSE lookup and ship name copy | [#5479](https://github.com/OpenCPN/OpenCPN/pull/5479) | not yet released |
+| **[GeoGate](https://github.com/fulup-bzh/GeoGate)** (npm `ggencoder`), AIS decoder used by Signal K | Multipart AIS sessions bounded and fragments released | [#71](https://github.com/fulup-bzh/GeoGate/pull/71) | ggencoder 1.0.14 |
 | **[pyais](https://github.com/M0r13n/pyais)**, AIS decoder | Encoding of truncated type 6, 8 and 24 messages; the [#227](https://github.com/M0r13n/pyais/issues/227) report is credited in the changelog | [#231](https://github.com/M0r13n/pyais/pull/231) | 3.3.1 |
 
 ## In review
 
-[PX4 GPS drivers](https://github.com/PX4/PX4-GPSDrivers/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (5), [ArduPilot](https://github.com/ArduPilot/ardupilot/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (2), [OpenCPN](https://github.com/OpenCPN/OpenCPN/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (3), [Signal K NMEA 2000](https://github.com/SignalK/n2k-signalk/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (1), [GeoGate](https://github.com/fulup-bzh/GeoGate/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (1)
+[PX4 GPS drivers](https://github.com/PX4/PX4-GPSDrivers/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (5), [ArduPilot](https://github.com/ArduPilot/ardupilot/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (2), [OpenCPN](https://github.com/OpenCPN/OpenCPN/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (3), [Signal K NMEA 2000](https://github.com/SignalK/n2k-signalk/pulls?q=is%3Apr+is%3Aopen+author%3Arifatkinali) (1)
 
 ## How
 
